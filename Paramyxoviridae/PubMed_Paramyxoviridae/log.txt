@@ -1,0 +1,88 @@
+NDV oncolytic: Retrieved 346 records
+NDV virotherapy: Retrieved 5 records
+NDV cancer therapy: Retrieved 302 records
+NDV HRX oncolytic: No results found
+NDV HRX virotherapy: No results found
+NDV HRX cancer therapy: No results found
+NDV MTH 68 H oncolytic: Retrieved 11 records
+NDV MTH 68 H virotherapy: Retrieved 7 records
+NDV MTH 68 H cancer therapy: Retrieved 6 records
+NDV PV701 oncolytic: No results found
+NDV PV701 virotherapy: No results found
+NDV PV701 cancer therapy: No results found
+NDV 73 T oncolytic: Retrieved 4 records
+NDV 73 T virotherapy: No results found
+NDV 73 T cancer therapy: Retrieved 5 records
+NDV Ulster oncolytic: No results found
+NDV Ulster virotherapy: Retrieved 1 records
+NDV Ulster cancer therapy: Retrieved 5 records
+NDV Hitchner B1 oncolytic: Retrieved 2 records
+NDV Hitchner B1 virotherapy: Retrieved 1 records
+NDV Hitchner B1 cancer therapy: Retrieved 1 records
+Sendai virus oncolytic: Retrieved 70 records
+Sendai virus virotherapy: Retrieved 54 records
+Sendai virus cancer therapy: Retrieved 195 records
+SeV oncolytic: Retrieved 7 records
+SeV virotherapy: Retrieved 9 records
+SeV cancer therapy: Retrieved 217 records
+Measles virus oncolytic: Retrieved 5 records
+Measles virus virotherapy: Retrieved 316 records
+Measles virus cancer therapy: Retrieved 331 records
+Measles virus Edmonston strain oncolytic: Retrieved 57 records
+Measles virus Edmonston virotherapy: Retrieved 49 records
+Measles virus Edmonston cancer therapy: Retrieved 40 records
+Canine distemper virus oncolytic: Retrieved 28 records
+Canine distemper virus virotherapy: Retrieved 18 records
+Canine distemper virus cancer therapy: Retrieved 18 records
+CDV Snyder Hill oncolytic: No results found
+CDV Snyder Hill virotherapy: No results found
+CDV Snyder Hill cancer therapy: No results found
+CDV Onderstepoort oncolytic: Retrieved 7 records
+CDV Onderstepoort virotherapy: Retrieved 4 records
+CDV Onderstepoort cancer therapy: Retrieved 4 records
+CDV Lederle attenuated oncolytic: No results found
+CDV Lederle attenuated virotherapy: No results found
+CDV Lederle attenuated cancer therapy: No results found
+MV CEA oncolytic: Retrieved 23 records
+MV CEA virotherapy: Retrieved 21 records
+MV CEA cancer therapy: Retrieved 30 records
+MV NIS oncolytic: Retrieved 37 records
+MV NIS virotherapy: Retrieved 31 records
+MV NIS cancer therapy: Retrieved 25 records
+MV s NAP oncolytic: No results found
+MV s NAP virotherapy: No results found
+MV s NAP cancer therapy: No results found
+MV antiCD20 oncolytic: Retrieved 3 records
+MV antiCD20 virotherapy: Retrieved 1 records
+MV antiCD20 cancer therapy: Retrieved 3 records
+MV antiEGFRvIII oncolytic: No results found
+MV antiEGFRvIII virotherapy: No results found
+MV antiEGFRvIII cancer therapy: No results found
+NDV HUJ oncolytic: Retrieved 5 records
+NDV HUJ virotherapy: Retrieved 4 records
+NDV HUJ cancer therapy: Retrieved 2 records
+rNDV B1 oncolytic: Retrieved 2 records
+rNDV B1 virotherapy: Retrieved 2 records
+rNDV B1 cancer therapy: Retrieved 2 records
+NDV F3aa oncolytic: Retrieved 8 records
+NDV F3aa virotherapy: Retrieved 6 records
+NDV F3aa cancer therapy: Retrieved 7 records
+NDV IL2 oncolytic: Retrieved 14 records
+NDV IL2 virotherapy: Retrieved 8 records
+NDV IL2 cancer therapy: Retrieved 17 records
+NDV GM CSF oncolytic: Retrieved 12 records
+NDV GM CSF virotherapy: Retrieved 9 records
+NDV GM CSF cancer therapy: Retrieved 12 records
+SeV armed variants oncolytic: No results found
+SeV armed variants virotherapy: No results found
+SeV armed variants cancer therapy: No results found
+rCDV GFP oncolytic: No results found
+rCDV GFP virotherapy: No results found
+rCDV GFP cancer therapy: No results found
+rCDV CD20 oncolytic: No results found
+rCDV CD20 virotherapy: No results found
+rCDV CD20 cancer therapy: No results found
+CDV reverse genetics constructs oncolytic: No results found
+CDV reverse genetics constructs virotherapy: No results found
+CDV reverse genetics constructs cancer therapy: No results found
+Master_Paramyxoviridae.xlsx created successfully

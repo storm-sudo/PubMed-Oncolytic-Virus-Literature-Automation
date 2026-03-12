@@ -1,0 +1,129 @@
+HSV 1: Error IncompleteRead(1081 bytes read)
+HSV 1 oncolytic: Retrieved 3 records
+HSV 1 virotherapy: Retrieved 506 records
+HSV 1 cancer therapy: Retrieved 966 records
+HSV 2: Retrieved 7185 records
+HSV 2 oncolytic: Retrieved 54 records
+HSV 2 virotherapy: Retrieved 41 records
+HSV 2 cancer therapy: Error Failed to parse the XML data (not well-formed (invalid token): line 7, column 102). Please make sure that the input data are not corrupted.
+HF10: Error Search Backend failed: XML Exception at /pubmed_gen/rbuild/version/20250923/entrez/2.20/src/internal/txxmldoc/XmlDocument.cpp(1449): code=6, XML: Parse failed
+HF10 oncolytic: Retrieved 51 records
+HF10 virotherapy: Retrieved 37 records
+HF10 cancer therapy: Retrieved 43 records
+Bovine herpesvirus 4: Retrieved 208 records
+Bovine herpesvirus 4 oncolytic: Retrieved 6 records
+Bovine herpesvirus 4 virotherapy: Retrieved 3 records
+Bovine herpesvirus 4 cancer therapy: Retrieved 4 records
+Herpesvirus saimiri: Retrieved 717 records
+Herpesvirus saimiri oncolytic: Retrieved 2 records
+Herpesvirus saimiri virotherapy: Retrieved 1 records
+Herpesvirus saimiri cancer therapy: Retrieved 18 records
+Marek's disease virus: Retrieved 1894 records
+Mareks disease virus oncolytic: No results found
+Mareks disease virus virotherapy: No results found
+Mareks disease virus cancer therapy: Retrieved 4 records
+Felid herpesvirus 1: Retrieved 41 records
+Felid herpesvirus 1 oncolytic: No results found
+Felid herpesvirus 1 virotherapy: No results found
+Felid herpesvirus 1 cancer therapy: Retrieved 1 records
+Canid alphaherpesvirus 1: Retrieved 12 records
+Canid alphaherpesvirus 1 oncolytic: Retrieved 1 records
+Canid alphaherpesvirus 1 virotherapy: No results found
+Canid alphaherpesvirus 1 cancer therapy: Retrieved 4 records
+dlsptk HSV: Retrieved 4 records
+dlsptk HSV oncolytic: No results found
+dlsptk HSV virotherapy: No results found
+dlsptk HSV cancer therapy: No results found
+HSV 1716: Retrieved 16 records
+HSV 1716 oncolytic: Retrieved 18 records
+HSV 1716 virotherapy: Retrieved 7 records
+HSV 1716 cancer therapy: Retrieved 19 records
+Seprehvir: Retrieved 4 records
+Seprehvir oncolytic: Retrieved 4 records
+Seprehvir virotherapy: Retrieved 2 records
+Seprehvir cancer therapy: Retrieved 3 records
+G207: Retrieved 180 records
+G207 oncolytic: Retrieved 114 records
+G207 virotherapy: Retrieved 55 records
+G207 cancer therapy: Retrieved 97 records
+G47Delta: Retrieved 85 records
+G47Delta oncolytic: Retrieved 83 records
+G47Delta virotherapy: Retrieved 57 records
+G47Delta cancer therapy: Retrieved 66 records
+Teserpaturev: Retrieved 12 records
+Teserpaturev oncolytic: Retrieved 12 records
+Teserpaturev virotherapy: Retrieved 8 records
+Teserpaturev cancer therapy: Retrieved 9 records
+Delytact: Retrieved 10 records
+Delytact oncolytic: Retrieved 9 records
+Delytact virotherapy: Retrieved 7 records
+Delytact cancer therapy: Retrieved 4 records
+NV1020: Retrieved 28 records
+NV1020 oncolytic: Retrieved 26 records
+NV1020 virotherapy: Retrieved 12 records
+NV1020 cancer therapy: Retrieved 23 records
+R7020: Retrieved 9 records
+R7020 oncolytic: Retrieved 2 records
+R7020 virotherapy: Retrieved 1 records
+R7020 cancer therapy: Retrieved 1 records
+T VEC: Retrieved 360 records
+T VEC oncolytic: Retrieved 425 records
+T VEC virotherapy: Retrieved 307 records
+T VEC cancer therapy: Retrieved 344 records
+Imlygic: Retrieved 47 records
+Imlygic oncolytic: Retrieved 632 records
+Imlygic virotherapy: Retrieved 445 records
+Imlygic cancer therapy: Retrieved 795 records
+M002: Retrieved 46 records
+M002 oncolytic: Retrieved 18 records
+M002 virotherapy: Retrieved 13 records
+M002 cancer therapy: Retrieved 11 records
+M032: Retrieved 24 records
+M032 oncolytic: Retrieved 21 records
+M032 virotherapy: Retrieved 18 records
+M032 cancer therapy: Retrieved 13 records
+rQNestin34.5: Retrieved 8 records
+rQNestin34.5 oncolytic: Retrieved 8 records
+rQNestin34.5 virotherapy: Retrieved 6 records
+rQNestin34.5 cancer therapy: Retrieved 6 records
+C134: Retrieved 85 records
+C134 oncolytic: Retrieved 33 records
+C134 virotherapy: Retrieved 26 records
+C134 cancer therapy: Retrieved 25 records
+RP1: Retrieved 1193 records
+RP1 oncolytic: Retrieved 7 records
+RP1 virotherapy: Retrieved 4 records
+RP1 cancer therapy: Retrieved 39 records
+RP2: Retrieved 1193 records
+RP2 oncolytic: No results found
+RP2 virotherapy: No results found
+RP2 cancer therapy: Retrieved 35 records
+RP3: Retrieved 418 records
+RP3 oncolytic: No results found
+RP3 virotherapy: No results found
+RP3 cancer therapy: Retrieved 14 records
+ONCR 177: Retrieved 1 records
+ONCR 177 oncolytic: Retrieved 1 records
+ONCR 177 virotherapy: Retrieved 1 records
+ONCR 177 cancer therapy: Retrieved 1 records
+OH2: Retrieved 3468 records
+OH2 oncolytic: Retrieved 20 records
+OH2 virotherapy: Retrieved 16 records
+OH2 cancer therapy: Retrieved 49 records
+BS001: Retrieved 18 records
+BS001 oncolytic: No results found
+BS001 virotherapy: No results found
+BS001 cancer therapy: Retrieved 1 records
+T3011: Retrieved 3 records
+T3011 oncolytic: Retrieved 2 records
+T3011 virotherapy: Retrieved 1 records
+T3011 cancer therapy: Retrieved 2 records
+CAN 2409: Retrieved 5 records
+CAN 2409 oncolytic: Retrieved 6 records
+CAN 2409 virotherapy: Retrieved 3 records
+CAN 2409 cancer therapy: Retrieved 287 records
+G47Delta mIL12: Retrieved 6 records
+G47Delta mIL12 oncolytic: Retrieved 6 records
+G47Delta mIL12 virotherapy: Retrieved 5 records
+G47Delta mIL12 cancer therapy: Retrieved 4 records
+Master_Herpesviridae.xlsx created successfully

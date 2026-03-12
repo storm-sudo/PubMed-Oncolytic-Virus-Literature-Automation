@@ -1,0 +1,28 @@
+Sindbis virus oncolytic: Retrieved 42 records
+Sindbis virus virotherapy: Retrieved 20 records
+Sindbis virus cancer therapy: Retrieved 84 records
+SINV oncolytic: Retrieved 9 records
+SINV virotherapy: Retrieved 4 records
+SINV cancer therapy: Retrieved 5 records
+Semliki Forest virus oncolytic: Retrieved 31 records
+Semliki Forest virus virotherapy: Retrieved 18 records
+Semliki Forest virus cancer therapy: Retrieved 95 records
+SFV oncolytic: Retrieved 22 records
+SFV virotherapy: Retrieved 14 records
+SFV cancer therapy: Retrieved 127 records
+M1 virus oncolytic: Retrieved 126 records
+M1 virus virotherapy: Retrieved 85 records
+M1 virus cancer therapy: Retrieved 263 records
+SFV IL12 oncolytic: Retrieved 3 records
+SFV IL12 virotherapy: Retrieved 1 records
+SFV IL12 cancer therapy: Retrieved 16 records
+SFV eIF4E modified replicons oncolytic: No results found
+SFV eIF4E modified replicons virotherapy: No results found
+SFV eIF4E modified replicons cancer therapy: No results found
+SINV EGFR retargeted vectors oncolytic: No results found
+SINV EGFR retargeted vectors virotherapy: No results found
+SINV EGFR retargeted vectors cancer therapy: No results found
+M1 armed variants oncolytic: Retrieved 1 records
+M1 armed variants virotherapy: HTTP error HTTP Error 400: Bad Request
+M1 armed variants cancer therapy: No results found
+Master_Togaviridae.xlsx created successfully

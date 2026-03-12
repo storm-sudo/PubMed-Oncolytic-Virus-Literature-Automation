@@ -1,0 +1,125 @@
+Human adenovirus type 2: Retrieved 169 records
+Human adenovirus type 2 oncolytic: Retrieved 126 records
+Human adenovirus type 2 virotherapy: Retrieved 71 records
+Human adenovirus type 2 cancer therapy: Retrieved 417 records
+Human adenovirus type 5: Retrieved 518 records
+Human adenovirus type 5 oncolytic: Retrieved 175 records
+Human adenovirus type 5 virotherapy: Retrieved 104 records
+Human adenovirus type 5 cancer therapy: Retrieved 438 records
+Canine adenovirus 1: Retrieved 48 records
+Canine adenovirus 1 oncolytic: Retrieved 6 records
+Canine adenovirus 1 virotherapy: Retrieved 5 records
+Canine adenovirus 1 cancer therapy: Retrieved 18 records
+Canine adenovirus 2: Retrieved 63 records
+Canine adenovirus 2 oncolytic: Retrieved 14 records
+Canine adenovirus 2 virotherapy: Retrieved 9 records
+Canine adenovirus 2 cancer therapy: Retrieved 17 records
+Avian adenovirus: Retrieved 297 records
+Avian adenovirus oncolytic: Retrieved 3 records
+Avian adenovirus virotherapy: Retrieved 2 records
+Avian adenovirus cancer therapy: Retrieved 19 records
+CELO virus: Retrieved 111 records
+CELO virus oncolytic: No results found
+CELO virus virotherapy: No results found
+CELO virus cancer therapy: Retrieved 2 records
+Onyx 015: Retrieved 170 records
+Onyx 015 oncolytic: Retrieved 1 records
+Onyx 015 virotherapy: Retrieved 59 records
+Onyx 015 cancer therapy: Retrieved 161 records
+dl1520 adenovirus: Retrieved 130 records
+dl1520 adenovirus oncolytic: Retrieved 59 records
+dl1520 adenovirus virotherapy: Retrieved 28 records
+dl1520 adenovirus cancer therapy: Retrieved 87 records
+H101: Retrieved 180 records
+H101 oncolytic: Retrieved 1 records
+H101 virotherapy: Retrieved 37 records
+H101 cancer therapy: Retrieved 53 records
+Oncorine: Retrieved 19 records
+Oncorine oncolytic: Retrieved 19 records
+Oncorine virotherapy: Retrieved 12 records
+Oncorine cancer therapy: Retrieved 16 records
+ONCOS 102: Retrieved 18 records
+ONCOS 102 oncolytic: Retrieved 17 records
+ONCOS 102 virotherapy: Retrieved 10 records
+ONCOS 102 cancer therapy: Retrieved 14 records
+Ad5 3 D24 GMCSF: Retrieved 14 records
+Ad5 3 D24 GMCSF oncolytic: Retrieved 14 records
+Ad5 3 D24 GMCSF virotherapy: Retrieved 12 records
+Ad5 3 D24 GMCSF cancer therapy: Retrieved 14 records
+TILT 123: Retrieved 24 records
+TILT 123 oncolytic: Retrieved 24 records
+TILT 123 virotherapy: Retrieved 16 records
+TILT 123 cancer therapy: Retrieved 27 records
+Igrelimogene litadenorepvec: Retrieved 7 records
+Igrelimogene litadenorepvec oncolytic: Retrieved 7 records
+Igrelimogene litadenorepvec virotherapy: Retrieved 6 records
+Igrelimogene litadenorepvec cancer therapy: Retrieved 7 records
+DNX 2401: Retrieved 30 records
+DNX 2401 oncolytic: Retrieved 28 records
+DNX 2401 virotherapy: Retrieved 21 records
+DNX 2401 cancer therapy: Retrieved 19 records
+Tasadenoturev: Retrieved 4 records
+Tasadenoturev oncolytic: Retrieved 3 records
+Tasadenoturev virotherapy: Retrieved 3 records
+Tasadenoturev cancer therapy: Retrieved 2 records
+LOAd703: Retrieved 7 records
+LOAd703 oncolytic: Retrieved 6 records
+LOAd703 virotherapy: Retrieved 4 records
+LOAd703 cancer therapy: Retrieved 6 records
+CG0070: Retrieved 20 records
+CG0070 oncolytic: Retrieved 13 records
+CG0070 virotherapy: Retrieved 6 records
+CG0070 cancer therapy: Retrieved 18 records
+Cretostimogene grenadenorepvec: Retrieved 11 records
+Cretostimogene grenadenorepvec oncolytic: Retrieved 7 records
+Cretostimogene grenadenorepvec virotherapy: Retrieved 4 records
+Cretostimogene grenadenorepvec cancer therapy: Retrieved 11 records
+VCN 01: Retrieved 12 records
+VCN 01 oncolytic: Retrieved 12 records
+VCN 01 virotherapy: Retrieved 9 records
+VCN 01 cancer therapy: Retrieved 10 records
+OBP 301: Retrieved 75 records
+OBP 301 oncolytic: Retrieved 69 records
+OBP 301 virotherapy: Retrieved 53 records
+OBP 301 cancer therapy: Retrieved 52 records
+Telomelysin: Retrieved 50 records
+Telomelysin oncolytic: Retrieved 47 records
+Telomelysin virotherapy: Retrieved 37 records
+Telomelysin cancer therapy: Retrieved 40 records
+OBP 702: Retrieved 29 records
+OBP 702 oncolytic: Retrieved 28 records
+OBP 702 virotherapy: Retrieved 19 records
+OBP 702 cancer therapy: Retrieved 24 records
+ColoAd1: Retrieved 8 records
+ColoAd1 oncolytic: Retrieved 29 records
+ColoAd1 virotherapy: Retrieved 19 records
+ColoAd1 cancer therapy: Retrieved 21 records
+Enadenotucirev: Retrieved 23 records
+Enadenotucirev oncolytic: Retrieved 23 records
+Enadenotucirev virotherapy: Retrieved 14 records
+Enadenotucirev cancer therapy: Retrieved 15 records
+Ad5 35 chimeric adenovirus: Retrieved 57 records
+Ad5 35 chimeric adenovirus oncolytic: Retrieved 16 records
+Ad5 35 chimeric adenovirus virotherapy: Retrieved 12 records
+Ad5 35 chimeric adenovirus cancer therapy: Retrieved 17 records
+AdDelta24 adenovirus: Retrieved 16 records
+AdDelta24 adenovirus oncolytic: Retrieved 12 records
+AdDelta24 adenovirus virotherapy: Retrieved 7 records
+AdDelta24 adenovirus cancer therapy: Retrieved 14 records
+Binary adenovirus system: Retrieved 2 records
+Binary adenovirus system oncolytic: Retrieved 4 records
+Binary adenovirus system virotherapy: Retrieved 1 records
+Binary adenovirus system cancer therapy: Retrieved 16 records
+CRAd S pk7: Retrieved 16 records
+CRAd S pk7 oncolytic: Retrieved 19 records
+CRAd S pk7 virotherapy: Retrieved 16 records
+CRAd S pk7 cancer therapy: Retrieved 9 records
+Ad5 yCD mutTKSR39rep ADP: No results found
+Ad5 yCD mutTKSR39rep ADP oncolytic: No results found
+Ad5 yCD mutTKSR39rep ADP virotherapy: No results found
+Ad5 yCD mutTKSR39rep ADP cancer therapy: No results found
+Canine CRAd adenovirus: Retrieved 6 records
+Canine CRAd adenovirus oncolytic: Retrieved 4 records
+Canine CRAd adenovirus virotherapy: Retrieved 3 records
+Canine CRAd adenovirus cancer therapy: Retrieved 3 records
+Master_Adenoviridae.xlsx created successfully

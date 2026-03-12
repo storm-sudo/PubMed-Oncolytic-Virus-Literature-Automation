@@ -1,0 +1,43 @@
+H 1PV oncolytic: Retrieved 85 records
+H 1PV virotherapy: Retrieved 64 records
+H 1PV cancer therapy: Retrieved 62 records
+ParvOryx oncolytic: Retrieved 8 records
+ParvOryx virotherapy: Retrieved 8 records
+ParvOryx cancer therapy: Retrieved 7 records
+MVM oncolytic: Retrieved 25 records
+MVM virotherapy: Retrieved 12 records
+MVM cancer therapy: Retrieved 262 records
+LuIII parvovirus oncolytic: Retrieved 7 records
+LuIII parvovirus virotherapy: Retrieved 5 records
+LuIII parvovirus cancer therapy: Retrieved 9 records
+Feline panleukopenia virus oncolytic: Retrieved 9 records
+Feline panleukopenia virus virotherapy: Retrieved 6 records
+Feline panleukopenia virus cancer therapy: Retrieved 9 records
+FPV oncolytic: Retrieved 2 records
+FPV virotherapy: No results found
+FPV cancer therapy: Retrieved 24 records
+Canine parvovirus oncolytic: Retrieved 11 records
+Canine parvovirus virotherapy: Retrieved 7 records
+Canine parvovirus cancer therapy: Retrieved 12 records
+CPV oncolytic: Retrieved 7 records
+CPV virotherapy: Retrieved 7 records
+CPV cancer therapy: Retrieved 42 records
+Porcine parvovirus oncolytic: Retrieved 1 records
+Porcine parvovirus virotherapy: Retrieved 1 records
+Porcine parvovirus cancer therapy: Retrieved 3 records
+PPV oncolytic: Retrieved 3 records
+PPV virotherapy: Retrieved 1 records
+PPV cancer therapy: Retrieved 1090 records
+Aleutian mink disease parvovirus oncolytic: No results found
+Aleutian mink disease parvovirus virotherapy: No results found
+Aleutian mink disease parvovirus cancer therapy: No results found
+AMDV oncolytic: No results found
+AMDV virotherapy: No results found
+AMDV cancer therapy: No results found
+H 1PV armed variants oncolytic: No results found
+H 1PV armed variants virotherapy: No results found
+H 1PV armed variants cancer therapy: No results found
+AAV pseudotyped oncolytic constructs oncolytic: No results found
+AAV pseudotyped oncolytic constructs virotherapy: No results found
+AAV pseudotyped oncolytic constructs cancer therapy: No results found
+Master_Parvoviridae.xlsx created successfully

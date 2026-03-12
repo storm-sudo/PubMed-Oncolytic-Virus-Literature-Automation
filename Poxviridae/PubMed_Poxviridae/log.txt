@@ -1,0 +1,125 @@
+Vaccinia virus: Retrieved 9996 records
+Vaccinia virus oncolytic: Retrieved 717 records
+Vaccinia virus virotherapy: Retrieved 495 records
+Vaccinia virus cancer therapy: Retrieved 921 records
+Vaccinia virus Western Reserve: Retrieved 28 records
+Vaccinia virus Western Reserve oncolytic: Retrieved 24 records
+Vaccinia virus Western Reserve virotherapy: Retrieved 16 records
+Vaccinia virus Western Reserve cancer therapy: Retrieved 19 records
+Vaccinia virus Lister strain: Retrieved 8 records
+Vaccinia virus Lister oncolytic: Retrieved 19 records
+Vaccinia virus Lister virotherapy: Retrieved 14 records
+Vaccinia virus Lister cancer therapy: Retrieved 15 records
+Vaccinia virus Wyeth strain: Retrieved 49 records
+Vaccinia virus Wyeth oncolytic: Retrieved 13 records
+Vaccinia virus Wyeth virotherapy: Retrieved 9 records
+Vaccinia virus Wyeth cancer therapy: Retrieved 14 records
+Vaccinia virus Copenhagen strain: Retrieved 12 records
+Vaccinia virus Copenhagen oncolytic: Retrieved 12 records
+Vaccinia virus Copenhagen virotherapy: Retrieved 8 records
+Vaccinia virus Copenhagen cancer therapy: Retrieved 15 records
+Myxoma virus: Retrieved 714 records
+Myxoma virus oncolytic: Retrieved 134 records
+Myxoma virus virotherapy: Retrieved 121 records
+Myxoma virus cancer therapy: Retrieved 73 records
+MYXV: HTTP error HTTP Error 400: Bad Request
+MYXV oncolytic: Retrieved 67 records
+MYXV virotherapy: Retrieved 3 records
+MYXV cancer therapy: Retrieved 33 records
+Yaba like disease virus: Retrieved 18 records
+Yaba like disease virus oncolytic: Retrieved 1 records
+Yaba like disease virus virotherapy: Retrieved 1 records
+Yaba like disease virus cancer therapy: Retrieved 2 records
+YLDV: Retrieved 12 records
+YLDV oncolytic: No results found
+YLDV virotherapy: No results found
+YLDV cancer therapy: No results found
+Raccoonpox virus: Retrieved 23 records
+Raccoonpox virus oncolytic: Retrieved 431 records
+Raccoonpox virus virotherapy: Retrieved 350 records
+Raccoonpox virus cancer therapy: Retrieved 640 records
+Swinepox virus: Retrieved 86 records
+Swinepox virus oncolytic: No results found
+Swinepox virus virotherapy: No results found
+Swinepox virus cancer therapy: No results found
+Fowlpox virus: Retrieved 699 records
+Fowlpox virus oncolytic: Retrieved 2 records
+Fowlpox virus virotherapy: Retrieved 1 records
+Fowlpox virus cancer therapy: Retrieved 53 records
+FWPV: Retrieved 61 records
+FWPV oncolytic: No results found
+FWPV virotherapy: No results found
+FWPV cancer therapy: Retrieved 1 records
+Canarypox virus: Retrieved 238 records
+Canarypox virus oncolytic: Retrieved 1 records
+Canarypox virus virotherapy: No results found
+Canarypox virus cancer therapy: Retrieved 32 records
+CNPV: Retrieved 39 records
+CNPV oncolytic: No results found
+CNPV virotherapy: No results found
+CNPV cancer therapy: No results found
+Capripox virus: Retrieved 51 records
+Capripox virus oncolytic: No results found
+Capripox virus virotherapy: No results found
+Capripox virus cancer therapy: Retrieved 1 records
+JX 594: Retrieved 57 records
+JX 594 oncolytic: Retrieved 55 records
+JX 594 virotherapy: Retrieved 46 records
+JX 594 cancer therapy: Retrieved 44 records
+Pexa Vec: Retrieved 37 records
+Pexa Vec oncolytic: Retrieved 35 records
+Pexa Vec virotherapy: Retrieved 24 records
+Pexa Vec cancer therapy: Error Remote end closed connection without response
+Pexastimogene devacirepvec: Retrieved 17 records
+Pexastimogene devacirepvec oncolytic: Retrieved 16 records
+Pexastimogene devacirepvec virotherapy: Retrieved 11 records
+Pexastimogene devacirepvec cancer therapy: Retrieved 13 records
+GL ONC1: Retrieved 3 records
+GL ONC1 oncolytic: Retrieved 3 records
+GL ONC1 virotherapy: Retrieved 3 records
+GL ONC1 cancer therapy: Retrieved 3 records
+GLV 1h68: Retrieved 48 records
+GLV 1h68 oncolytic: Retrieved 47 records
+GLV 1h68 virotherapy: Retrieved 44 records
+GLV 1h68 cancer therapy: Retrieved 41 records
+Olvi Vec: Retrieved 4 records
+Olvi Vec oncolytic: Retrieved 3 records
+Olvi Vec virotherapy: Retrieved 2 records
+Olvi Vec cancer therapy: Retrieved 4 records
+vvDD vaccinia virus: Retrieved 31 records
+vvDD oncolytic: Retrieved 31 records
+vvDD virotherapy: Retrieved 22 records
+vvDD cancer therapy: Retrieved 24 records
+TG6002: Retrieved 11 records
+TG6002 oncolytic: Retrieved 11 records
+TG6002 virotherapy: Retrieved 9 records
+TG6002 cancer therapy: Retrieved 8 records
+CF33: Retrieved 45 records
+CF33 oncolytic: Retrieved 28 records
+CF33 virotherapy: Retrieved 14 records
+CF33 cancer therapy: Retrieved 26 records
+CF33 hNIS: Retrieved 12 records
+CF33 hNIS oncolytic: Retrieved 12 records
+CF33 hNIS virotherapy: Retrieved 6 records
+CF33 hNIS cancer therapy: Retrieved 7 records
+CF33 hNIS antiPDL1: Retrieved 7 records
+CF33 hNIS antiPDL1 oncolytic: Retrieved 9 records
+CF33 hNIS antiPDL1 virotherapy: Retrieved 6 records
+CF33 hNIS antiPDL1 cancer therapy: Retrieved 6 records
+MYXV M135KO: Retrieved 152 records
+MYXV M135KO oncolytic: Retrieved 67 records
+MYXV M135KO virotherapy: Retrieved 57 records
+MYXV M135KO cancer therapy: Retrieved 33 records
+ALVAC: Retrieved 361 records
+ALVAC oncolytic: No results found
+ALVAC virotherapy: No results found
+ALVAC cancer therapy: Retrieved 45 records
+NYVAC: Retrieved 148 records
+NYVAC oncolytic: No results found
+NYVAC virotherapy: Retrieved 2 records
+NYVAC cancer therapy: Retrieved 16 records
+V VET1: Retrieved 3 records
+V VET1 oncolytic: No results found
+V VET1 virotherapy: No results found
+V VET1 cancer therapy: No results found
+Master_Poxviridae.xlsx created successfully

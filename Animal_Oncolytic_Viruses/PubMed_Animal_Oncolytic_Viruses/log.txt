@@ -1,0 +1,43 @@
+Orf virus oncolytic: Retrieved 23 records
+Orf virus virotherapy: Retrieved 13 records
+Orf virus cancer therapy: Retrieved 31 records
+ORFV oncolytic: Retrieved 16 records
+ORFV virotherapy: Retrieved 11 records
+ORFV cancer therapy: Retrieved 11 records
+Tanapox virus oncolytic: Retrieved 12 records
+Tanapox virus virotherapy: Retrieved 9 records
+Tanapox virus cancer therapy: Retrieved 8 records
+TPV oncolytic: Retrieved 8 records
+TPV virotherapy: Retrieved 6 records
+TPV cancer therapy: Retrieved 31 records
+Yaba monkey tumor virus oncolytic: No results found
+Yaba monkey tumor virus virotherapy: No results found
+Yaba monkey tumor virus cancer therapy: No results found
+YMTV oncolytic: No results found
+YMTV virotherapy: No results found
+YMTV cancer therapy: No results found
+Chandipura virus oncolytic: Retrieved 333 records
+Chandipura virus virotherapy: Retrieved 230 records
+Chandipura virus cancer therapy: Retrieved 280 records
+CHPV oncolytic: Retrieved 2 records
+CHPV virotherapy: No results found
+CHPV cancer therapy: Retrieved 6 records
+Mengovirus vMC24 oncolytic: Retrieved 1 records
+Mengovirus vMC24 virotherapy: Retrieved 1 records
+Mengovirus vMC24 cancer therapy: Retrieved 1 records
+vMC24 oncolytic: Retrieved 1 records
+vMC24 virotherapy: Retrieved 1 records
+vMC24 cancer therapy: Retrieved 1 records
+Theiler’s murine encephalomyelitis virus oncolytic: Retrieved 2 records
+Theilers murine encephalomyelitis virus virotherapy: No results found
+Theilers murine encephalomyelitis virus cancer therapy: Retrieved 5 records
+TMEV oncolytic: Retrieved 1 records
+TMEV virotherapy: Retrieved 1 records
+TMEV cancer therapy: Retrieved 8 records
+Japanese encephalitis virus oncolytic: Retrieved 3 records
+Japanese encephalitis virus virotherapy: Retrieved 3 records
+Japanese encephalitis virus cancer therapy: Retrieved 20 records
+JEV oncolytic: Retrieved 4 records
+JEV virotherapy: Retrieved 2 records
+JEV cancer therapy: Retrieved 130 records
+Master_Animal_Oncolytic_Viruses.xlsx created successfully
